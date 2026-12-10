@@ -1,0 +1,520 @@
+:where(.gh-public-shell, .gh-staff-shell, .login-page, .tracking-page) {
+  background: var(--ready-pumice) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+:where(.gh-public-shell, .gh-staff-shell, .login-page, .tracking-page) * {
+  color: var(--ready-obsidian) !important;
+  border-color: var(--ready-pumice) !important;
+}
+
+.gh-topbar,
+.gh-staff-header,
+.sms-modal {
+  background: var(--ready-chalk) !important;
+}
+
+.gh-proto-strip,
+.login-page {
+  background: var(--ready-pumice) !important;
+}
+
+:where(.gh-public-shell, .gh-staff-shell, .login-page, .tracking-page) [class*="card"],
+:where(.gh-public-shell, .gh-staff-shell, .login-page, .tracking-page) [class*="panel"],
+:where(.gh-public-shell, .gh-staff-shell) .panel,
+:where(.gh-public-shell, .gh-staff-shell) .portal-choice,
+:where(.gh-public-shell, .gh-staff-shell) .responder-select-box,
+:where(.gh-public-shell, .gh-staff-shell) .hospital-banner,
+:where(.gh-public-shell, .gh-staff-shell) .journey-map-overlay,
+:where(.gh-public-shell, .gh-staff-shell) .journey-destination {
+  background: var(--ready-limestone) !important;
+}
+
+.gh-logo-mark,
+.brand-mark.large {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.gh-kicker-pill {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.gh-logo-mark *,
+.brand-mark.large * {
+  color: var(--ready-chalk) !important;
+}
+
+.qt-icon,
+.wc-icon,
+.rr-icon,
+.panel-icon,
+.portal-choice-icon,
+.hospital-avatar,
+.it-icon,
+.gps-pill,
+.coach-icon,
+.sms-badge,
+.destination-icon {
+  background: var(--ready-sulfur) !important;
+}
+
+.gh-sos-cta,
+.send-sos-red-btn,
+.primary-button,
+.danger-btn,
+.atmist-accept-btn,
+.send-sms-now-btn,
+.cpr-beat-btn,
+.call-108-pill {
+  background: var(--ready-ember) !important;
+  border-color: var(--ready-ember) !important;
+}
+
+.gh-sos-cta:hover,
+.send-sos-red-btn:hover,
+.primary-button:hover,
+.danger-btn:hover,
+.atmist-accept-btn:hover,
+.send-sms-now-btn:hover,
+.cpr-beat-btn:hover,
+.call-108-pill:hover {
+  background: var(--ready-ember) !important;
+}
+
+.offline-toggle.active {
+  background: var(--ready-ember) !important;
+  border-color: var(--ready-ember) !important;
+}
+
+.secondary-button,
+.outline-button,
+.icon-button,
+.offline-toggle,
+.responder-select-box select,
+.facility-select,
+.login-select-block select,
+.followup-row select,
+.followup-row input,
+.facility-filters input,
+.facility-filters select,
+.sms-compose textarea {
+  background: var(--ready-limestone) !important;
+  border-color: var(--ready-obsidian) !important;
+}
+
+.lang-pill.active,
+.coach-tab.active,
+.pill-btn.active,
+.stn-link.active,
+.count-tile.selected,
+.incident-tile.selected,
+.triage-3way button.selected,
+.coach-dots span.active {
+  background: var(--ready-violet) !important;
+  border-color: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.lang-pill.active *,
+.coach-tab.active *,
+.pill-btn.active *,
+.stn-link.active *,
+.count-tile.selected *,
+.incident-tile.selected *,
+.triage-3way button.selected *,
+.coach-dots span.active * {
+  color: var(--ready-chalk) !important;
+}
+
+.prio-pill,
+.mci-mini,
+.atmist-tag,
+.facility-badge,
+.cmd-stat-pill.critical,
+.redirect-notice,
+.message-strip,
+.inline-error,
+.bs-note {
+  background: var(--ready-sulfur) !important;
+  border-color: var(--ready-sulfur) !important;
+}
+
+.redirect-notice *,
+.message-strip *,
+.inline-error *,
+.bs-note * {
+  color: var(--ready-obsidian) !important;
+}
+
+.cmd-stat-pill,
+.cmd-tool-btn,
+.ai-badge,
+.hazard-chip,
+.hazard-bar,
+.intake-108-bar,
+.cmd-queue-col,
+.cmd-detail-col,
+.queue-item,
+.merge-mini,
+.merge-tag,
+.channel-tag,
+.overview-kpis > div,
+.mci-suggest-box,
+.advisory-note-box,
+.pt-btn,
+.crew-top-bar,
+.cpc-dest-strip,
+.hazard-alert-inline,
+.hk-card,
+.atmist-card,
+.atmist-decline-btn,
+.bed-stepper button,
+.cap-status-btn,
+.adm-hist-note,
+.win-btn,
+.fh-pill,
+.ai-over-4 > div,
+.audit-actor,
+.gh-quick-tile,
+.lang-pills,
+.coach-langs,
+.coach-tab,
+.spot-chip,
+.incident-tile,
+.count-tile,
+.triage-q-card,
+.triage-3way button,
+.voice-btn,
+.tracker-eta-strip,
+.responder-row,
+.sms-preset-chip {
+  background: var(--ready-limestone) !important;
+}
+
+.wizard-progress span,
+.coach-dots span,
+.ss-num {
+  background: var(--ready-pumice) !important;
+}
+
+.wizard-progress span.active,
+.seven-step.current .ss-num,
+.ss-pulse,
+.coach-dots span.done,
+.coach-dots span.active,
+.seven-step.done .ss-num {
+  background: var(--ready-violet) !important;
+}
+
+.seven-step.current,
+.seven-step.current .ss-num {
+  color: var(--ready-violet) !important;
+}
+
+.seven-step.done .ss-num {
+  color: var(--ready-chalk) !important;
+}
+
+.stn-link:hover {
+  background: var(--ready-sulfur) !important;
+}
+
+.text-danger-link {
+  color: var(--ready-ember) !important;
+}
+
+.triage-3way button.danger {
+  background: var(--ready-ember) !important;
+  border-color: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.cmd-tool-btn.warn,
+.overview-kpis > div.warn,
+.mci-suggest-box,
+.hazard-alert-inline,
+.atmist-flood-note,
+.hk-card.alert {
+  background: var(--ready-sulfur) !important;
+}
+
+.dark-pill-btn,
+.mci-alert-banner,
+.atmist-head,
+.coded-sms-box {
+  background: var(--ready-obsidian) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.dark-pill-btn *,
+.mci-alert-banner *,
+.atmist-head *,
+.coded-sms-box * {
+  color: var(--ready-chalk) !important;
+}
+
+.atmist-head .atmist-tag,
+.atmist-head .prio-pill,
+.mci-alert-banner .prio-pill {
+  background: var(--ready-sulfur) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.hazard-chip.active,
+.crew-big-red-btn,
+.crew-big-blue-btn,
+.hazard-bar .primary-button {
+  background: var(--ready-ember) !important;
+  border-color: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.online-pill,
+.cap-status-btn.accepting.active,
+.queue-item.selected,
+.shortlist-row.selected,
+.win-btn.active,
+.prio-select-btn.active.p3,
+.pt-btn.minor.active,
+.sc-box.minor {
+  background: var(--ready-violet) !important;
+  border-color: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.online-pill *,
+.cap-status-btn.accepting.active *,
+.queue-item.selected *,
+.shortlist-row.selected *,
+.win-btn.active *,
+.prio-select-btn.active.p3 *,
+.pt-btn.minor.active *,
+.sc-box.minor * {
+  color: var(--ready-chalk) !important;
+}
+
+.prio-select-btn.active.p1,
+.pt-btn.immediate.active,
+.sc-box.immediate,
+.cap-status-btn.diverting.active {
+  background: var(--ready-ember) !important;
+  border-color: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.prio-select-btn.active.p2,
+.pt-btn.delayed.active,
+.sc-box.delayed,
+.cap-status-btn.limited.active {
+  background: var(--ready-sulfur) !important;
+  border-color: var(--ready-sulfur) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.prio-select-btn.active.p4,
+.pt-btn.deceased.active,
+.sc-box.deceased {
+  background: var(--ready-obsidian) !important;
+  border-color: var(--ready-obsidian) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.prio-select-btn.active.p4 *,
+.pt-btn.deceased.active *,
+.sc-box.deceased * {
+  color: var(--ready-chalk) !important;
+}
+
+.prio-stacked .p1,
+.dot.p1 { background: var(--ready-ember) !important; }
+.prio-stacked .p2,
+.dot.p2 { background: var(--ready-sulfur) !important; }
+.prio-stacked .p3,
+.dot.p3 { background: var(--ready-violet) !important; }
+.prio-stacked .p4,
+.dot.p4 { background: var(--ready-obsidian) !important; }
+
+.prio-select-btn.active.p4 *,
+.pt-btn.deceased.active *,
+.sc-box.deceased * {
+  color: var(--ready-chalk) !important;
+}
+
+.merge-mini,
+.merge-tag,
+.channel-tag,
+.fh-pill {
+  background: var(--ready-sulfur) !important;
+}
+
+.fh-pill.ok,
+.hold-badge,
+.facility-badge.eligible {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.fh-pill.ok *,
+.hold-badge *,
+.facility-badge.eligible * {
+  color: var(--ready-chalk) !important;
+}
+
+.facility-badge.excluded {
+  background: var(--ready-sulfur) !important;
+}
+
+.facility-badge.eligible {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.facility-badge.eligible * {
+  color: var(--ready-chalk) !important;
+}
+
+.ai-badge {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+  border-color: var(--ready-violet) !important;
+}
+
+.ai-badge * {
+  color: var(--ready-chalk) !important;
+}
+
+.lvl.als {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.lvl.bls {
+  background: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.prio-select-btn.active.p3 *,
+.online-pill i {
+  background: var(--ready-sulfur) !important;
+}
+
+.sms-result {
+  background: var(--ready-sulfur) !important;
+  border-color: var(--ready-sulfur) !important;
+}
+
+.adm-hist-note,
+.i108-fields select,
+.i108-fields input {
+  background: var(--ready-limestone) !important;
+}
+
+.cph-bar-col i,
+.am-bar i,
+.bs-bar i {
+  background: var(--ready-violet) !important;
+}
+
+.bs-bar i.warn {
+  background: var(--ready-ember) !important;
+}
+
+.gh-incident-pin {
+  background: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.gh-hosp-pin {
+  background: var(--ready-limestone) !important;
+  border-color: var(--ready-violet) !important;
+  color: var(--ready-violet) !important;
+}
+
+.gh-hosp-pin.selected {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.gh-unit-pill,
+.gh-unit-pill.als {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.gh-unit-pill.bls {
+  background: var(--ready-ember) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.map-attribution {
+  background: var(--ready-chalk) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.destination-state.declined,
+.destination-state.timed_out {
+  color: var(--ready-ember) !important;
+}
+
+.offline-alert-card,
+.coded-sms-box,
+.tracker-banner {
+  background: var(--ready-obsidian) !important;
+  border-color: var(--ready-obsidian) !important;
+}
+
+.offline-alert-card *,
+.tracker-banner * {
+  color: var(--ready-chalk) !important;
+}
+
+.tracker-banner .prio-pill {
+  background: var(--ready-sulfur) !important;
+  color: var(--ready-obsidian) !important;
+}
+
+.coded-sms-box {
+  color: var(--ready-chalk) !important;
+}
+
+.green-dot,
+.tracking-live-pill i,
+.tracking-live-pill,
+.live-clock-pill,
+.destination-state.auto_accepted,
+.destination-state.accepted,
+.journey-eta b,
+.journey-destination .destination-icon {
+  color: var(--ready-violet) !important;
+}
+
+.green-dot,
+.tracking-live-pill i {
+  background: var(--ready-violet) !important;
+}
+
+.live-clock-pill {
+  background: var(--ready-violet) !important;
+  color: var(--ready-chalk) !important;
+}
+
+.live-clock-pill * {
+  color: var(--ready-chalk) !important;
+}
+
+.live-clock-pill i {
+  background: var(--ready-sulfur) !important;
+}
+
+.ambulance-marker-pulse {
+  border-color: #524AE975 !important;
+  background: #524AE920 !important;
+}
+
+.map-frame,
+.offline-map-placeholder,
+.journey-map-wrap {
+  background: var(--ready-limestone) !important;
+}
