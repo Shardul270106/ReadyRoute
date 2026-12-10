@@ -48,17 +48,30 @@ export function FirstAidCoach({ lang = 'en', onChangeLang, initialGuideId = 'not
       return
     }
     setVoiceNote('')
-    window.speechSynthesis.cancel()
-    const utter = new SpeechSynthesisUtterance(currentStep)
-    utter.lang = lang === 'hi' ? 'hi-IN' : lang === 'mr' ? 'mr-IN' : 'en-IN'
+    const synthesis = window.speechSynthesis
+    const speechLocale = t?.speechLang || (lang === 'hi' ? 'hi-IN' : lang === 'mr' ? 'mr-IN' : 'en-IN')
+    const voices = synthesis.getVoices()
+    const primaryLanguage = speechLocale.split('-')[0].toLowerCase()
+    const voice = voices.find((item) => item.lang?.toLowerCase() === speechLocale.toLowerCase())
+      || voices.find((item) => item.lang?.toLowerCase().split(/[-_]/)[0] === primaryLanguage)
+
+    if (lang === 'mr' && !voice) {
+      setVoiceNote(voices.length ? (t?.voiceUnavailable || 'No Marathi speech voice is available on this device.') : (t?.voiceLoading || 'Speech voices are still loading. Try again in a moment.'))
+      return
+    }
+
+    synthesis.cancel()
+    const utter = new window.SpeechSynthesisUtterance(currentStep)
+    utter.lang = speechLocale
+    if (voice) utter.voice = voice
     utter.rate = 0.95
     utter.onend = () => setSpeaking(false)
     utter.onerror = () => {
       setSpeaking(false)
-      setVoiceNote('Device voice pack unavailable for this language; follow the written step.')
+      setVoiceNote(t?.voiceError || 'The device speech voice could not play. Check its voice settings and volume.')
     }
     setSpeaking(true)
-    window.speechSynthesis.speak(utter)
+    synthesis.speak(utter)
   }
 
   const playClick = () => {
