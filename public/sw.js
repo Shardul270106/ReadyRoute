@@ -1,4 +1,4 @@
-const CACHE_NAME = 'golden-hour-shell-v1'
+const CACHE_NAME = 'golden-hour-shell-v2'
 const APP_SHELL = ['/','/favicon.svg','/icons.svg']
 
 self.addEventListener('install', (event) => {
