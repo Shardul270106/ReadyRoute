@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shardul270106/ReadyRoute/main/public/favicon.svg" width="56" height="56" alt="ReadyRoute heart-pulse favicon" />
+</p>
+
 # ReadyRoute Frontend
 
 A React and Vite single-page application for the ReadyRoute Mumbai 108 emergency-response demonstration. It contains the public SOS and first-aid experience plus role-based command, ambulance crew, hospital ER, and admin portals.
